@@ -1,8 +1,8 @@
-# PoE2 Boss Radar Hack
+# Path of Exile 2 Boss Radar Hack
 
 Download: soon
 
-Boss radar for PoE2: marks boss arenas and phase timers before you arrive.
+Boss radar for Path of Exile 2: marks boss arenas and phase timers before you arrive.
 
 ## Marks
 
@@ -11,6 +11,6 @@ Boss radar for PoE2: marks boss arenas and phase timers before you arrive.
 - phase timer
 - add waves
 
-Admin loader, PoE2, INSERT, F6.
+Admin loader, Path of Exile 2, INSERT, F6.
 
 Windows 10/11.
